@@ -1,0 +1,5 @@
+{
+  "name": "Pi² ParallelX",
+  "description": "A production-quality demonstration of the Pi² Network features: Proof-of-Execution (PoE) Visualizer and FastSet Conflict Detector, built with React, TypeScript, and Tailwind.",
+  "requestFramePermissions": []
+}
